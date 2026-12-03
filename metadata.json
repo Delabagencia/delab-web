@@ -1,0 +1,6 @@
+{
+  "name": "DELAB",
+  "description": "Sitio web oficial de DELAB. Diseño gráfico, contenido para redes sociales y estrategia digital en Quito, Ecuador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

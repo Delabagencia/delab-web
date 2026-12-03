@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-green: #7AE63E;
+    --brand-blue: #2252CC;
+    --brand-purple: #9334E5;
+    --brand-navy: #010736;
+    --brand-navy-light: #0D1747;
+    --brand-text: #D7DDF2;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #010736;
+    color: #D7DDF2;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Archivo Black', sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  .font-accent {
+    font-family: 'Space Grotesk', sans-serif;
+  }
+}
+
+/* Custom smooth marquee */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Glass & editorial surface utilities */
+.surface-card {
+  background: rgba(13, 23, 71, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(147, 52, 229, 0.18);
+}
+
+.surface-card-hover:hover {
+  border-color: rgba(122, 230, 62, 0.45);
+  box-shadow: 0 10px 30px -10px rgba(122, 230, 62, 0.15);
+}
