@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { PackagesSection } from '../components/PackagesSection';
 import { ContractingConditions } from '../components/ContractingConditions';
@@ -8,6 +8,41 @@ import { motion } from 'framer-motion';
 import { editorialEase, editorialFadeUp, cardEntrance } from '../components/AnimatedSection';
 
 export const PackagesPage: React.FC = () => {
+    // SEO - Página de Paquetes
+  useEffect(() => {
+    const title = 'Planes y Paquetes de Diseño Digital | DELAB';
+    const description =
+      'Conoce los paquetes Essential, Creator y Growth de DELAB. Servicios de diseño gráfico, contenido para redes sociales y edición de Reels en Quito, Ecuador.';
+
+    document.title = title;
+
+    let metaDescription = document.querySelector(
+      'meta[name="description"]'
+    );
+
+    if (!metaDescription) {
+      metaDescription = document.createElement('meta');
+      metaDescription.setAttribute('name', 'description');
+      document.head.appendChild(metaDescription);
+    }
+
+    metaDescription.setAttribute('content', description);
+
+    let canonical = document.querySelector(
+      'link[rel="canonical"]'
+    );
+
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+
+    canonical.setAttribute(
+      'href',
+      `${window.location.origin}/paquetes`
+    );
+  }, []);
   const navigate = useNavigate();
   const [staticCount, setStaticCount] = useState<number>(8);
   const [reelsCount, setReelsCount] = useState<number>(4);

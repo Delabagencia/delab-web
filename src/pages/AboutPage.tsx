@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import { AboutSection } from '../components/AboutSection';
@@ -7,6 +7,41 @@ import { UserCheck, Zap, Shield, HeartHandshake, Compass, ArrowRight, MessageSqu
 import { editorialEase, editorialFadeUp, staggerContainer, cardEntrance } from '../components/AnimatedSection';
 
 export const AboutPage: React.FC = () => {
+    // SEO - Página Sobre DELAB
+  useEffect(() => {
+    const title = 'Sobre DELAB | Estudio Creativo Independiente';
+    const description =
+      'Conoce DELAB, un proyecto creativo independiente en Quito y Valle de Los Chillos. Diseño, contenido digital y estrategia con trato directo y creatividad.';
+
+    document.title = title;
+
+    let metaDescription = document.querySelector(
+      'meta[name="description"]'
+    );
+
+    if (!metaDescription) {
+      metaDescription = document.createElement('meta');
+      metaDescription.setAttribute('name', 'description');
+      document.head.appendChild(metaDescription);
+    }
+
+    metaDescription.setAttribute('content', description);
+
+    let canonical = document.querySelector(
+      'link[rel="canonical"]'
+    );
+
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+
+    canonical.setAttribute(
+      'href',
+      `${window.location.origin}/sobre-delab`
+    );
+  }, []);
   const whatsappUrl = DELAB_CONFIG.brand.whatsappUrl || 'https://wa.me/593992666909';
 
   return (

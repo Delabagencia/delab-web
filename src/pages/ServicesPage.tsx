@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { DELAB_CONFIG } from '../data/config';
 import { 
@@ -16,6 +16,41 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { editorialEase, editorialFadeUp, cardEntrance } from '../components/AnimatedSection';
 
 export const ServicesPage: React.FC = () => {
+    // SEO - Página de Servicios
+  useEffect(() => {
+    const title = 'Servicios | Diseño y Marketing Digital - DELAB';
+    const description =
+      'Descubre los servicios de DELAB: diseño de contenido, creación de piezas gráficas, edición de Reels y estrategia digital para marcas en Quito, Ecuador.';
+
+    document.title = title;
+
+    let metaDescription = document.querySelector(
+      'meta[name="description"]'
+    );
+
+    if (!metaDescription) {
+      metaDescription = document.createElement('meta');
+      metaDescription.setAttribute('name', 'description');
+      document.head.appendChild(metaDescription);
+    }
+
+    metaDescription.setAttribute('content', description);
+
+    let canonical = document.querySelector(
+      'link[rel="canonical"]'
+    );
+
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+
+    canonical.setAttribute(
+      'href',
+      `${window.location.origin}/servicios`
+    );
+  }, []);
   const [activeTab, setActiveTab] = useState<string>('content-design');
   const services = DELAB_CONFIG.services;
   const workflow = DELAB_CONFIG.workflow;

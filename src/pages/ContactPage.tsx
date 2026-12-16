@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useSearchParams } from 'react-router-dom';
 import { ContactSection } from '../components/ContactSection';
@@ -7,6 +7,35 @@ import { HelpCircle, Clock, CreditCard, Layers, MessageSquare, Instagram, Mail }
 import { editorialEase, editorialFadeUp, staggerContainer, cardEntrance } from '../components/AnimatedSection';
 
 export const ContactPage: React.FC = () => {
+    useEffect(() => {
+    document.title = 'Contacto | Hablemos de tu Proyecto - DELAB';
+
+    const description =
+      'Contacta con DELAB para impulsar tu marca con diseño gráfico, creación de contenido y estrategia digital en Quito y Valle de Los Chillos, Ecuador.';
+
+    let metaDescription = document.querySelector('meta[name="description"]');
+
+    if (!metaDescription) {
+      metaDescription = document.createElement('meta');
+      metaDescription.setAttribute('name', 'description');
+      document.head.appendChild(metaDescription);
+    }
+
+    metaDescription.setAttribute('content', description);
+
+    let canonical = document.querySelector('link[rel="canonical"]');
+
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+
+    canonical.setAttribute(
+      'href',
+      `${window.location.origin}/contacto`
+    );
+  }, []);
   const [searchParams] = useSearchParams();
   const preselectedPackage = searchParams.get('paquete') || undefined;
   const preselectedService = searchParams.get('servicio') || searchParams.get('proyecto') || undefined;
