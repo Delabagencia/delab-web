@@ -1,3 +1,8 @@
+import streetwearImage from '../assets/images/delab_editorial_streetwear_1794444649396.jpg';
+import coffeeImage from '../assets/images/delab_cafe_culinary_1794444649045.jpg';
+import beautyImage from '../assets/images/delab_beauty_aesthetic_1794444649122.jpg';
+import creativeImage from '../assets/images/delab_creative_director_1794444649611.jpg';
+
 export interface PortfolioItem {
   id: string;
   title: string;
@@ -83,7 +88,7 @@ export const DELAB_CONFIG = {
       timeframe: 'Días 15 - 18 del mes'
     }
   ] as WorkflowStep[],
-  
+
   services: [
     {
       id: 'content-design',
@@ -307,7 +312,7 @@ export const DELAB_CONFIG = {
       categoryLabel: 'Diseño de Contenido',
       niche: 'Moda Urbana & Streetwear',
       shortDescription: 'Sistema editorial gráfico para marca de ropa urbana independiente.',
-      image: '/src/assets/images/delab_editorial_streetwear_1794444649396.jpg',
+      image: streetwearImage,
       aspect: 'wide',
       year: '2026',
       clientContext: 'Marca emergente de streetwear con necesidad de elevar su feed de Instagram con un lenguaje editorial contemporáneo y tipografía de alto impacto.',
@@ -318,7 +323,7 @@ export const DELAB_CONFIG = {
         'Guía de aplicación de tipografías y color para Stories'
       ],
       galleryImages: [
-        '/src/assets/images/delab_editorial_streetwear_1794444649396.jpg'
+        streetwearImage
       ],
       isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con fotografías y artes finales de tu proyecto en src/data/config.ts.'
     },
@@ -329,7 +334,7 @@ export const DELAB_CONFIG = {
       categoryLabel: 'Carruseles & Contenido',
       niche: 'Gastronomía & Cafeterías',
       shortDescription: 'Contenido visual y storytelling para cafetería de especialidad en Quito.',
-      image: '/src/assets/images/delab_cafe_culinary_1794444649045.jpg',
+      image: coffeeImage,
       aspect: 'square',
       year: '2026',
       clientContext: 'Cafetería de especialidad y pastelería artesanal que buscaba educar a su comunidad sobre perfiles de tueste y origen del grano.',
@@ -340,7 +345,7 @@ export const DELAB_CONFIG = {
         'Estructura de llamados a la acción para visitas al local'
       ],
       galleryImages: [
-        '/src/assets/images/delab_cafe_culinary_1794444649045.jpg'
+        coffeeImage
       ],
       isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con fotografías y artes finales de tu proyecto en src/data/config.ts.'
     },
@@ -351,7 +356,7 @@ export const DELAB_CONFIG = {
       categoryLabel: 'Diseño de Contenido',
       niche: 'Belleza & Cosmética',
       shortDescription: 'Diseño minimalista para línea de cosmética limpia y botánica.',
-      image: '/src/assets/images/delab_beauty_aesthetic_1794444649122.jpg',
+      image: beautyImage,
       aspect: 'square',
       year: '2026',
       clientContext: 'Emprendimiento de cuidado de la piel que requería transmitir pureza, sofisticación y transparencia en sus ingredientes.',
@@ -362,7 +367,7 @@ export const DELAB_CONFIG = {
         'Paleta visual y estilo de composición de producto'
       ],
       galleryImages: [
-        '/src/assets/images/delab_beauty_aesthetic_1794444649122.jpg'
+        beautyImage
       ],
       isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con fotografías y artes finales de tu proyecto en src/data/config.ts.'
     },
@@ -373,7 +378,7 @@ export const DELAB_CONFIG = {
       categoryLabel: 'Contenido en Video',
       niche: 'Comercio Local & Servicios',
       shortDescription: 'Edición rítmica, subtítulos animados y transiciones para formato vertical.',
-      image: '/src/assets/images/delab_editorial_streetwear_1794444649396.jpg',
+      image: streetwearImage,
       aspect: 'tall',
       year: '2026',
       clientContext: 'Negocio local que contaba con videos grabados en smartphone pero necesitaba edición profesional con ganchos iniciales y subtitulado llamativo.',
@@ -384,7 +389,7 @@ export const DELAB_CONFIG = {
         'Efectos de sonido y selección musical acorde a tendencias'
       ],
       galleryImages: [
-        '/src/assets/images/delab_editorial_streetwear_1794444649396.jpg'
+        streetwearImage
       ],
       isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con clips reales de Reels y TikTok en src/data/config.ts.'
     },
@@ -395,7 +400,7 @@ export const DELAB_CONFIG = {
       categoryLabel: 'Branding & Estrategia',
       niche: 'Profesional Independiente',
       shortDescription: 'Definición de voz, pilares y plantilla para consultor independiente.',
-      image: '/src/assets/images/delab_creative_director_1794444649611.jpg',
+      image: creativeImage,
       aspect: 'square',
       year: '2026',
       clientContext: 'Profesional de servicios que buscaba posicionar su marca personal como referente en su área.',
@@ -406,7 +411,7 @@ export const DELAB_CONFIG = {
         'Calendario editorial para 30 días'
       ],
       galleryImages: [
-        '/src/assets/images/delab_creative_director_1794444649611.jpg'
+        creativeImage
       ],
       isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con tu caso de estudio en src/data/config.ts.'
     }

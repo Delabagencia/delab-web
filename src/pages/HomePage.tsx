@@ -2,6 +2,8 @@ import React, { useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { Hero } from '../components/Hero';
 import { DELAB_CONFIG } from '../data/config';
+import streetwearImage from '../assets/images/delab_editorial_streetwear_1794444649396.jpg';
+import coffeeImage from '../assets/images/delab_cafe_culinary_1794444649045.jpg';
 import { 
   ArrowRight, 
   ArrowUpRight, 
@@ -210,7 +212,7 @@ export const HomePage: React.FC = () => {
 
                 <div className="rounded-xl overflow-hidden aspect-[4/3] bg-[#010736] mb-6 border border-[#2252CC]/30">
                   <img
-                    src="/src/assets/images/delab_cafe_culinary_1794444649045.jpg"
+                    src={coffeeImage}
                     alt="Diseño de contenido"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
@@ -264,7 +266,7 @@ export const HomePage: React.FC = () => {
 
                 <div className="rounded-xl overflow-hidden aspect-[4/3] bg-[#010736] mb-6 border border-[#9334E5]/30 relative">
                   <img
-                    src="/src/assets/images/delab_editorial_streetwear_1794444649396.jpg"
+                    src={streetwearImage}
                     alt="Edición vertical de Reels"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
