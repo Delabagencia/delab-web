@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { Hero } from '../components/Hero';
 import { DELAB_CONFIG } from '../data/config';
@@ -14,6 +14,39 @@ import { motion } from 'framer-motion';
 import { editorialEase, editorialFadeUp, cardEntrance } from '../components/AnimatedSection';
 
 export const HomePage: React.FC = () => {
+    useEffect(() => {
+    const title = 'DELAB | Diseño gráfico y marketing digital en Quito';
+    const description = 'Diseño gráfico, contenido para redes sociales y edición de Reels en Quito. En DELAB transformamos ideas en contenido creativo para tu marca.';
+
+    document.title = title;
+
+    let metaDescription = document.querySelector(
+      'meta[name="description"]'
+    );
+
+    if (!metaDescription) {
+      metaDescription = document.createElement('meta');
+      metaDescription.setAttribute('name', 'description');
+      document.head.appendChild(metaDescription);
+    }
+
+    metaDescription.setAttribute('content', description);
+
+    let canonical = document.querySelector(
+      'link[rel="canonical"]'
+    );
+
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.setAttribute('rel', 'canonical');
+      document.head.appendChild(canonical);
+    }
+
+    canonical.setAttribute(
+      'href',
+      `${window.location.origin}/`
+    );
+  }, []);
   const navigate = useNavigate();
   const whatsappUrl = DELAB_CONFIG.brand.whatsappUrl || 'https://wa.me/593992666909';
   const featuredProjects = DELAB_CONFIG.portfolioProjects.slice(0, 3);
