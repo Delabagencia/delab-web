@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { DELAB_CONFIG } from '../data/config';
+import coffeeImage from '../assets/images/delab_cafe_culinary_1794444649045.jpg';
+import streetwearImage from '../assets/images/delab_editorial_streetwear_1794444649396.jpg';
 import { 
   Check, 
   Info, 
@@ -253,7 +255,7 @@ export const ServicesPage: React.FC = () => {
                     </div>
                     <div className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 border border-[#2252CC]/30">
                       <img 
-                        src="/src/assets/images/delab_cafe_culinary_1794444649045.jpg" 
+                        src={coffeeImage} 
                         alt="Diseño gastronómico" 
                         className="w-full h-full object-cover"
                       />
@@ -283,7 +285,7 @@ export const ServicesPage: React.FC = () => {
                     </div>
                     <div className="rounded-2xl overflow-hidden aspect-[4/3] mb-6 border border-[#9334E5]/30 relative">
                       <img 
-                        src="/src/assets/images/delab_editorial_streetwear_1794444649396.jpg" 
+                        src={streetwearImage} 
                         alt="Edición vertical" 
                         className="w-full h-full object-cover"
                       />
