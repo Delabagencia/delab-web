@@ -53,12 +53,11 @@ export const DELAB_CONFIG = {
     name: 'DELAB',
     tagline: 'Ideas que conectan. Contenido que comunica.',
     city: 'Quito y Valle de Los Chillos, Ecuador',
-    instagramHandle: '@delabagencia',
-    instagramUrl: 'https://www.instagram.com/delabagencia?utm_source=ig_web_button_share_sheet&rpxt=ZDNlZDc0MzIxNw==',
+    instagramHandle: '@delab.mkt',
+    instagramUrl: 'https://www.instagram.com/delab.mkt/',
     whatsappNumber: '+593992666909',
     whatsappDisplay: '+593 99 266 6909',
     whatsappUrl: 'https://wa.me/593992666909',
-    email: 'contacto@delab.ec',
   },
 
   // Flujo de trabajo transparente (UX informativa)
