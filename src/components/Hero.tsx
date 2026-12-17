@@ -4,6 +4,7 @@ import { DELAB_CONFIG } from '../data/config';
 import { ArrowUpRight, ArrowRight, Disc, Zap } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { editorialEase, editorialFadeUp, cardEntrance } from './AnimatedSection';
+import streetwearImage from '../assets/images/delab_editorial_streetwear_1794444649396.jpg';
 
 interface HeroProps {
   onExploreServices?: () => void;
@@ -179,7 +180,7 @@ export const Hero: React.FC<HeroProps> = () => {
                 {/* Main Art Asset: Streetwear / Editorial High-Contrast Artwork */}
                 <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-[#010736] border border-[#9334E5]/50 group">
                   <img
-                    src="/src/assets/images/delab_editorial_streetwear_1794444649396.jpg"
+                    src={streetwearImage} 
                     alt="Dirección de arte editorial por DELAB"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     referrerPolicy="no-referrer"
