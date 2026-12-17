@@ -145,11 +145,11 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onConsultPro
           <div className="flex items-center gap-3">
             <FolderGit2 className="w-5 h-5 text-[#7AE63E] shrink-0" />
             <span>
-              Portafolio en constante actualización. Los proyectos y piezas se configuran de forma centralizada en el código.
+              Las imágenes y casos visibles son muestras conceptuales para mostrar dirección creativa. No representan clientes contratados ni resultados comerciales.
             </span>
           </div>
           <span className="text-[#7AE63E] font-semibold shrink-0">
-            DELAB Freelance Studio
+            MUESTRAS CONCEPTUALES
           </span>
         </div>
 
