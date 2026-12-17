@@ -3,7 +3,9 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { DelabLogo } from './DelabLogo';
 import { Menu, X, ArrowUpRight } from 'lucide-react';
 
-export const Navbar: React.FC = () => {
+interface NavbarProps { onLogoActivate?: () => void; }
+
+export const Navbar: React.FC<NavbarProps> = ({ onLogoActivate }) => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
@@ -45,6 +47,7 @@ export const Navbar: React.FC = () => {
               to="/"
               className="whitespace-nowrap shrink-0 flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7AE63E]"
               aria-label="DELAB - Ir a la página de inicio"
+              onClick={onLogoActivate}
             >
               <DelabLogo size="md" />
             </Link>

@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { DelabLogo } from './DelabLogo';
 import { DELAB_CONFIG } from '../data/config';
-import { Instagram, ArrowUp, Mail, MapPin } from 'lucide-react';
+import { Instagram, ArrowUp, MessageSquare, MapPin } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
                 "{DELAB_CONFIG.brand.tagline}"
               </p>
               <p className="text-xs sm:text-sm text-[#D7DDF2]/70 max-w-md font-sans leading-relaxed">
-                Proyecto creativo independiente de diseño gráfico, video y estrategia digital para marcas en Quito y Valle de Los Chillos, Ecuador.
+                Proyecto creativo independiente de diseño gráfico, video y estrategia digital. Trabajo directamente con marcas de Quito y Valle de Los Chillos, Ecuador.
               </p>
             </div>
 
@@ -91,11 +91,13 @@ export const Footer: React.FC = () => {
                 ¿Listo para darle una nueva perspectiva a tus redes sociales?
               </p>
               <a
-                href={`mailto:${DELAB_CONFIG.brand.email}`}
+                href={DELAB_CONFIG.brand.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-xs font-accent text-white hover:text-[#7AE63E] transition-colors"
               >
-                <Mail className="w-3.5 h-3.5 text-[#7AE63E]" />
-                <span>{DELAB_CONFIG.brand.email}</span>
+                <MessageSquare className="w-3.5 h-3.5 text-[#7AE63E]" />
+                <span>{DELAB_CONFIG.brand.whatsappDisplay}</span>
               </a>
             </div>
 

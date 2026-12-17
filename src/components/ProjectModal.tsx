@@ -43,6 +43,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
           onClick={onClose}
           className="absolute top-5 right-5 p-2 rounded-lg bg-[#010736]/80 text-[#D7DDF2] hover:text-white hover:bg-[#2252CC] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7AE63E]"
           aria-label="Cerrar modal"
+          autoFocus
         >
           <X className="w-5 h-5" />
         </button>
@@ -72,7 +73,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
         {/* Placeholder notice if present */}
         {project.isPlaceholderNote && (
           <div className="mb-6 p-3 rounded-lg bg-[#010736]/80 border border-[#9334E5]/40 text-xs font-accent text-[#D7DDF2]/80">
-            <span className="text-[#7AE63E] font-bold block mb-0.5">Nota para el propietario de DELAB:</span>
+            <span className="text-[#7AE63E] font-bold block mb-0.5">Muestra conceptual:</span>
             {project.isPlaceholderNote}
           </div>
         )}
@@ -101,7 +102,7 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose, on
         {/* Deliverables Section */}
         <div className="mb-8">
           <h3 className="text-xs font-accent uppercase tracking-wider text-white font-bold mb-3">
-            Entregables Producidos
+            Entregables de la propuesta
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {project.deliverables.map((item, idx) => (

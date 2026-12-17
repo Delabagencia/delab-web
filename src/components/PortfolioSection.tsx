@@ -84,7 +84,16 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onConsultPro
               <div
                 key={project.id}
                 onClick={() => setActiveProject(project)}
-                className={`group cursor-pointer rounded-2xl bg-[#0D1747]/80 border border-[#2252CC]/30 hover:border-[#7AE63E]/60 p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#010736]/70 ${
+                onKeyDown={(event) => {
+                  if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    setActiveProject(project);
+                  }
+                }}
+                role="button"
+                tabIndex={0}
+                aria-label={`Ver detalles del proyecto: ${project.title}`}
+                className={`group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7AE63E] rounded-2xl bg-[#0D1747]/80 border border-[#2252CC]/30 hover:border-[#7AE63E]/60 p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#010736]/70 ${
                   isFeatured ? 'md:col-span-2 lg:col-span-2' : 'col-span-1'
                 }`}
               >
@@ -136,11 +145,11 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onConsultPro
           <div className="flex items-center gap-3">
             <FolderGit2 className="w-5 h-5 text-[#7AE63E] shrink-0" />
             <span>
-              Portafolio en constante actualización. Los proyectos y piezas se configuran de forma centralizada en el código.
+              Las imágenes y casos visibles son muestras conceptuales para mostrar dirección creativa. No representan clientes contratados ni resultados comerciales.
             </span>
           </div>
           <span className="text-[#7AE63E] font-semibold shrink-0">
-            DELAB Freelance Studio
+            MUESTRAS CONCEPTUALES
           </span>
         </div>
 

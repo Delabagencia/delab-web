@@ -53,12 +53,11 @@ export const DELAB_CONFIG = {
     name: 'DELAB',
     tagline: 'Ideas que conectan. Contenido que comunica.',
     city: 'Quito y Valle de Los Chillos, Ecuador',
-    instagramHandle: '@delabagencia',
-    instagramUrl: 'https://www.instagram.com/delabagencia?utm_source=ig_web_button_share_sheet&rpxt=ZDNlZDc0MzIxNw==',
+    instagramHandle: '@delab.mkt',
+    instagramUrl: 'https://www.instagram.com/delab.mkt/',
     whatsappNumber: '+593992666909',
     whatsappDisplay: '+593 99 266 6909',
     whatsappUrl: 'https://wa.me/593992666909',
-    email: 'contacto@delab.ec',
   },
 
   // Flujo de trabajo transparente (UX informativa)
@@ -225,8 +224,8 @@ export const DELAB_CONFIG = {
     },
     {
       id: 'custom',
-      name: 'PERSONALIZADO',
-      price: 'A MEDIDA',
+      name: 'CUSTOM',
+      price: 'COTIZACIÓN',
       numericPrice: 0,
       period: 'Cotización según alcance',
       description: 'Para marcas que necesitan una solución adaptada a sus objetivos y necesidades específicas.',
@@ -315,7 +314,7 @@ export const DELAB_CONFIG = {
       image: streetwearImage,
       aspect: 'wide',
       year: '2026',
-      clientContext: 'Marca emergente de streetwear con necesidad de elevar su feed de Instagram con un lenguaje editorial contemporáneo y tipografía de alto impacto.',
+      clientContext: 'Muestra conceptual de una marca de streetwear. Se plantea un feed editorial contemporáneo con tipografía de alto impacto; no corresponde a un cliente contratado.',
       creativeObjective: 'Desarrollar una composición gráfica estructurada que comunique actitud urbana sin saturación, combinando fotografía de estudio con contrastes en azul eléctrico y tipografías condensadas.',
       deliverables: [
         '8 piezas estáticas para feed con composición editorial',
@@ -325,7 +324,7 @@ export const DELAB_CONFIG = {
       galleryImages: [
         streetwearImage
       ],
-      isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con fotografías y artes finales de tu proyecto en src/data/config.ts.'
+      isPlaceholderNote: 'Proyecto conceptual de muestra. No representa un cliente real ni resultados comerciales; se presenta para mostrar dirección creativa.'
     },
     {
       id: 'specialty-coffee',
@@ -333,11 +332,11 @@ export const DELAB_CONFIG = {
       category: 'CAROUSELS',
       categoryLabel: 'Carruseles & Contenido',
       niche: 'Gastronomía & Cafeterías',
-      shortDescription: 'Contenido visual y storytelling para cafetería de especialidad en Quito.',
+      shortDescription: 'Muestra conceptual: contenido visual y storytelling para cafetería de especialidad en Quito.',
       image: coffeeImage,
       aspect: 'square',
       year: '2026',
-      clientContext: 'Cafetería de especialidad y pastelería artesanal que buscaba educar a su comunidad sobre perfiles de tueste y origen del grano.',
+      clientContext: 'Muestra conceptual para una cafetería de especialidad. La propuesta explora cómo comunicar perfiles de tueste y origen del grano; no corresponde a un cliente contratado.',
       creativeObjective: 'Transformar el conocimiento técnico del café en carruseles cálidos, visualmente atractivos y fáciles de digerir para el consumidor casual.',
       deliverables: [
         '3 carruseles educativos de 6 diapositivas cada uno',
@@ -347,7 +346,7 @@ export const DELAB_CONFIG = {
       galleryImages: [
         coffeeImage
       ],
-      isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con fotografías y artes finales de tu proyecto en src/data/config.ts.'
+      isPlaceholderNote: 'Proyecto conceptual de muestra. No representa un cliente real ni resultados comerciales; se presenta para mostrar dirección creativa.'
     },
     {
       id: 'clean-beauty',
@@ -355,11 +354,11 @@ export const DELAB_CONFIG = {
       category: 'CONTENT DESIGN',
       categoryLabel: 'Diseño de Contenido',
       niche: 'Belleza & Cosmética',
-      shortDescription: 'Diseño minimalista para línea de cosmética limpia y botánica.',
+      shortDescription: 'Muestra conceptual: diseño minimalista para línea de cosmética limpia y botánica.',
       image: beautyImage,
       aspect: 'square',
       year: '2026',
-      clientContext: 'Emprendimiento de cuidado de la piel que requería transmitir pureza, sofisticación y transparencia en sus ingredientes.',
+      clientContext: 'Muestra conceptual para una marca de cuidado de la piel. La dirección visual explora pureza, sofisticación y transparencia; no corresponde a un cliente contratado.',
       creativeObjective: 'Composiciones con aire visual amplio, paleta suave y tipografía serif elegante que resalte la textura del producto.',
       deliverables: [
         'Serie de 10 publicaciones de catálogo y beneficios',
@@ -369,7 +368,7 @@ export const DELAB_CONFIG = {
       galleryImages: [
         beautyImage
       ],
-      isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con fotografías y artes finales de tu proyecto en src/data/config.ts.'
+      isPlaceholderNote: 'Proyecto conceptual de muestra. No representa un cliente real ni resultados comerciales; se presenta para mostrar dirección creativa.'
     },
     {
       id: 'dynamic-reels-cut',
@@ -377,11 +376,11 @@ export const DELAB_CONFIG = {
       category: 'VIDEO CONTENT',
       categoryLabel: 'Contenido en Video',
       niche: 'Comercio Local & Servicios',
-      shortDescription: 'Edición rítmica, subtítulos animados y transiciones para formato vertical.',
+      shortDescription: 'Muestra conceptual: edición rítmica, subtítulos animados y transiciones para formato vertical.',
       image: streetwearImage,
       aspect: 'tall',
       year: '2026',
-      clientContext: 'Negocio local que contaba con videos grabados en smartphone pero necesitaba edición profesional con ganchos iniciales y subtitulado llamativo.',
+      clientContext: 'Muestra conceptual de edición vertical para un negocio local. Se exploran ganchos iniciales y subtítulos; no corresponde a un cliente contratado.',
       creativeObjective: 'Lograr una retención superior al 65% en los primeros 3 segundos a través de micro-cortes, diseño sonoro y tipografía cinética.',
       deliverables: [
         '4 Reels editados de 15 a 30 segundos',
@@ -391,7 +390,7 @@ export const DELAB_CONFIG = {
       galleryImages: [
         streetwearImage
       ],
-      isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con clips reales de Reels y TikTok en src/data/config.ts.'
+      isPlaceholderNote: 'Proyecto conceptual de muestra. No representa un cliente real ni resultados comerciales; se presenta para mostrar dirección creativa.'
     },
     {
       id: 'brand-identity-system',
@@ -399,11 +398,11 @@ export const DELAB_CONFIG = {
       category: 'BRANDING',
       categoryLabel: 'Branding & Estrategia',
       niche: 'Profesional Independiente',
-      shortDescription: 'Definición de voz, pilares y plantilla para consultor independiente.',
+      shortDescription: 'Muestra conceptual: definición de voz, pilares y plantilla para consultor independiente.',
       image: creativeImage,
       aspect: 'square',
       year: '2026',
-      clientContext: 'Profesional de servicios que buscaba posicionar su marca personal como referente en su área.',
+      clientContext: 'Muestra conceptual de identidad y estrategia para una marca personal profesional. No corresponde a un cliente contratado.',
       creativeObjective: 'Construir una presencia sobria pero contemporánea, con mensajes directos que transmitan credibilidad y valor real.',
       deliverables: [
         'Manual de pilares de comunicación y tono de voz',
@@ -413,7 +412,7 @@ export const DELAB_CONFIG = {
       galleryImages: [
         creativeImage
       ],
-      isPlaceholderNote: 'Espacio de muestra editable: Reemplaza con tu caso de estudio en src/data/config.ts.'
+      isPlaceholderNote: 'Proyecto conceptual de muestra. No representa un cliente real ni resultados comerciales; se presenta para mostrar dirección creativa.'
     }
   ] as PortfolioItem[]
 };
