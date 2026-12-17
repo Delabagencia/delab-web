@@ -43,7 +43,7 @@ export const ContractingConditions: React.FC = () => {
             ANTES DE EMPEZAR
           </h2>
           <p className="text-sm sm:text-base text-[#D7DDF2]/80 max-w-xl mx-auto font-sans">
-            La claridad y la transparencia hacen que los proyectos fluyan sin fricción. Aquí tienes todos los puntos clave de nuestro acuerdo de trabajo.
+            La claridad y la transparencia hacen que los proyectos fluyan sin fricción. Aquí tienes los puntos clave del acuerdo de trabajo.
           </p>
         </div>
 
@@ -121,7 +121,7 @@ export const ContractingConditions: React.FC = () => {
         <div className="mt-8 p-4 rounded-xl bg-[#0D1747]/50 border border-[#2252CC]/25 flex items-center gap-3 text-xs text-[#D7DDF2]/80 font-accent">
           <CheckCheck className="w-4 h-4 text-[#7AE63E] shrink-0" />
           <span>
-            Cada entrega incluye una revisión puntual para afinar detalles antes de publicar. Sin cláusulas confusas.
+            Cada entrega incluye una ronda de ajustes acordada antes de publicar. La administración de redes, respuestas a mensajes y pauta se contratan por separado.
           </span>
         </div>
 
