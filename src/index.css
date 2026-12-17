@@ -54,3 +54,80 @@
   border-color: rgba(122, 230, 62, 0.45);
   box-shadow: 0 10px 30px -10px rgba(122, 230, 62, 0.15);
 }
+
+
+/* DELAB MODE: brief brand easter egg, automatically dismissed by the app. */
+.delab-mode-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(circle at center, rgba(34, 82, 204, .32), rgba(1, 7, 54, .96) 68%);
+  animation: delab-mode-wash 2.6s ease both;
+}
+.delab-mode-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 1.5rem;
+  text-align: center;
+  animation: delab-mode-content .5s ease .12s both;
+}
+.delab-mode-mark {
+  display: flex;
+  width: 5rem;
+  height: 5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 1.5rem;
+  color: #010736;
+  background: #7AE63E;
+  box-shadow: 0 0 70px rgba(122, 230, 62, .3);
+  animation: delab-mode-mark .65s cubic-bezier(.2, .8, .2, 1) both;
+}
+.delab-mode-label {
+  margin-top: 1.75rem;
+  color: #7AE63E;
+  font: 700 .8rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: .35em;
+}
+.delab-mode-title {
+  margin-top: .75rem;
+  color: #fff;
+  font-family: 'Archivo Black', sans-serif;
+  font-size: clamp(1.8rem, 6vw, 3.2rem);
+  letter-spacing: -.04em;
+}
+.delab-mode-dots { display: flex; gap: .5rem; margin-top: 1.25rem; }
+.delab-mode-dots span { width: .5rem; height: .5rem; border-radius: 999px; }
+.delab-mode-dots span:nth-child(1) { background: #2252CC; }
+.delab-mode-dots span:nth-child(2) { background: #9334E5; }
+.delab-mode-dots span:nth-child(3) { background: #7AE63E; }
+.delab-mode-orbit {
+  position: absolute;
+  width: min(80vw, 20rem);
+  aspect-ratio: 1;
+  border: 1px solid rgba(34, 82, 204, .7);
+  border-radius: 50%;
+  animation: delab-mode-orbit 2.4s ease-out both;
+}
+.delab-mode-orbit-reverse {
+  width: min(60vw, 15rem);
+  border-color: rgba(147, 52, 229, .7);
+  animation-duration: 2.2s;
+  animation-delay: .12s;
+  animation-direction: reverse;
+}
+@keyframes delab-mode-wash { from { opacity: 0; } 25% { opacity: 1; } to { opacity: .92; } }
+@keyframes delab-mode-mark { 0% { transform: scale(.35) rotate(-24deg); opacity: 0; } 55% { transform: scale(1.12) rotate(8deg); opacity: 1; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
+@keyframes delab-mode-orbit { from { transform: rotate(0) scale(.75); opacity: 0; } 35% { opacity: .8; } to { transform: rotate(360deg) scale(1.15); opacity: 0; } }
+@keyframes delab-mode-content { from { transform: translateY(18px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .delab-mode-overlay, .delab-mode-mark, .delab-mode-orbit, .delab-mode-content { animation: none; }
+}
