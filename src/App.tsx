@@ -18,8 +18,8 @@ const DELAB_KEY_SEQUENCE = 'delab';
 export default function App() {
   const [isDelabModeActive, setIsDelabModeActive] = useState(false);
   const logoTapCount = useRef(0);
-  const logoTapTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
-  const activationTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const logoTapTimer = useRef<number | undefined>(undefined);
+  const activationTimer = useRef<number | undefined>(undefined);
   const floatingWhatsAppUrl = `https://wa.me/${DELAB_CONFIG.brand.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('¡Hola DELAB! Vengo desde el sitio web y me gustaría información sobre sus servicios de contenido y paquetes.')}`;
 
   const activateDelabMode = useCallback(() => {
@@ -42,7 +42,7 @@ export default function App() {
 
   useEffect(() => {
     let typedKeys = '';
-    let resetTimer: ReturnType<typeof setTimeout> | undefined;
+    let resetTimer: number | undefined;
     const handleKeyDown = (event: KeyboardEvent) => {
       const target = event.target as HTMLElement | null;
       if (event.ctrlKey || event.altKey || event.metaKey || event.key.length !== 1 ||
