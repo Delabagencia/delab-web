@@ -84,7 +84,16 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({ onConsultPro
               <div
                 key={project.id}
                 onClick={() => setActiveProject(project)}
-                className={`group cursor-pointer rounded-2xl bg-[#0D1747]/80 border border-[#2252CC]/30 hover:border-[#7AE63E]/60 p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#010736]/70 ${
+                onKeyDown={(event) => {
+                  if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    setActiveProject(project);
+                  }
+                }}
+                role="button"
+                tabIndex={0}
+                aria-label={`Ver detalles del proyecto: ${project.title}`}
+                className={`group cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#7AE63E] rounded-2xl bg-[#0D1747]/80 border border-[#2252CC]/30 hover:border-[#7AE63E]/60 p-5 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#010736]/70 ${
                   isFeatured ? 'md:col-span-2 lg:col-span-2' : 'col-span-1'
                 }`}
               >
