@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
@@ -17,21 +17,60 @@ import { ContactPage } from './pages/ContactPage';
 import { DELAB_CONFIG } from './data/config';
 import { MessageSquare } from 'lucide-react';
 
+const BARREL_ROLL_PHRASE = 'do a barrel roll';
+
 export default function App() {
+  const [isBarrelRolling, setIsBarrelRolling] = useState(false);
   const floatingWhatsAppUrl = `https://wa.me/${DELAB_CONFIG.brand.whatsappNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
     '¡Hola DELAB! Vengo desde el sitio web y me gustaría información sobre sus servicios de contenido y paquetes.'
   )}`;
 
+  useEffect(() => {
+    let typedKeys = '';
+    let resetTimer: ReturnType<typeof setTimeout> | undefined;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.ctrlKey || event.altKey || event.metaKey || event.key.length !== 1) return;
+
+      typedKeys = (typedKeys + event.key).toLowerCase().slice(-BARREL_ROLL_PHRASE.length);
+      if (typedKeys === BARREL_ROLL_PHRASE && !isBarrelRolling) {
+        setIsBarrelRolling(true);
+        window.setTimeout(() => setIsBarrelRolling(false), 1250);
+        typedKeys = '';
+      }
+
+      if (resetTimer) window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        typedKeys = '';
+      }, 1800);
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      if (resetTimer) window.clearTimeout(resetTimer);
+    };
+  }, [isBarrelRolling]);
+
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-[#010736] text-[#D7DDF2] flex flex-col font-sans selection:bg-[#7AE63E] selection:text-[#010736]">
-        {/* Scroll restoration helper */}
+      <div className={`min-h-screen bg-[#010736] text-[#D7DDF2] flex flex-col font-sans selection:bg-[#7AE63E] selection:text-[#010736] ${isBarrelRolling ? 'delab-barrel-roll' : ''}`}>
+        <style>{`
+          @keyframes delab-barrel-roll {
+            0% { transform: rotate(0deg) scale(1); }
+            45% { transform: rotate(390deg) scale(.88); }
+            100% { transform: rotate(360deg) scale(1); }
+          }
+          .delab-barrel-roll {
+            transform-origin: center center;
+            animation: delab-barrel-roll 1.2s cubic-bezier(.35,.05,.2,1) both;
+          }
+          @media (prefers-reduced-motion: reduce) {
+            .delab-barrel-roll { animation: none; }
+          }
+        `}</style>
         <ScrollToTop />
-
-        {/* Global Multi-Page Navbar */}
         <Navbar />
-
-        {/* Application Page Routing */}
         <main className="flex-grow">
           <Routes>
             <Route path="/" element={<HomePage />} />
@@ -43,11 +82,7 @@ export default function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>
-
-        {/* Global Multi-Page Footer */}
         <Footer />
-
-        {/* Floating Quick WhatsApp Floating Button */}
         <a
           href={floatingWhatsAppUrl}
           target="_blank"
