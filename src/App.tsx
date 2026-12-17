@@ -9,6 +9,7 @@ import { PortfolioPage } from './pages/PortfolioPage';
 import { AboutPage } from './pages/AboutPage';
 import { PackagesPage } from './pages/PackagesPage';
 import { ContactPage } from './pages/ContactPage';
+import { NotFoundPage } from './pages/NotFoundPage';
 import { DELAB_CONFIG } from './data/config';
 import { MessageSquare, Sparkles } from 'lucide-react';
 
@@ -77,7 +78,7 @@ export default function App() {
             <Route path="/sobre-delab" element={<AboutPage />} />
             <Route path="/paquetes" element={<PackagesPage />} />
             <Route path="/contacto" element={<ContactPage />} />
-            <Route path="*" element={<Navigate to="/" replace />} />
+          <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </main>
         <Footer />
